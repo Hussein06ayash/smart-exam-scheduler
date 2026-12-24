@@ -1,0 +1,233 @@
+[
+  {
+    "id": "S1001",
+    "name": "Rami Haddad",
+    "major": "Computer Science",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1002",
+    "name": "Maya Khoury",
+    "major": "Computer Science",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1003",
+    "name": "Omar Saleh",
+    "major": "Computer Engineering",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1004",
+    "name": "Nour El Amine",
+    "major": "Mathematics",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1005",
+    "name": "Karim Aoun",
+    "major": "Computer Science",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1006",
+    "name": "Lina Mansour",
+    "major": "Computer Engineering",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1007",
+    "name": "Hadi Farah",
+    "major": "Computer Science",
+    "year": 1,
+    "groupMember": false
+  },
+  {
+    "id": "S1008",
+    "name": "Yara Nassif",
+    "major": "Computer Science",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1009",
+    "name": "Jad Chamoun",
+    "major": "Computer Engineering",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1010",
+    "name": "Rana Tannous",
+    "major": "Mathematics",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1011",
+    "name": "Ziad Hamdan",
+    "major": "Computer Science",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1012",
+    "name": "Mira Daher",
+    "major": "Computer Science",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1013",
+    "name": "Tarek Sleiman",
+    "major": "Computer Engineering",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1014",
+    "name": "Dana Ghanem",
+    "major": "Computer Science",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1015",
+    "name": "Elie Rizk",
+    "major": "Computer Science",
+    "year": 2,
+    "groupMember": false
+  },
+  {
+    "id": "S1016",
+    "name": "Joelle Azar",
+    "major": "Computer Science",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1017",
+    "name": "Sami Abboud",
+    "major": "Computer Engineering",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1018",
+    "name": "Hiba Kassem",
+    "major": "Mathematics",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1019",
+    "name": "Nadim Fakhoury",
+    "major": "Computer Science",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1020",
+    "name": "Rita Moussa",
+    "major": "Computer Science",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1021",
+    "name": "Bilal Itani",
+    "major": "Computer Engineering",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1022",
+    "name": "Celine Bou Saab",
+    "major": "Computer Science",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1023",
+    "name": "Ahmad Zein",
+    "major": "Computer Science",
+    "year": 3,
+    "groupMember": false
+  },
+  {
+    "id": "S1024",
+    "name": "Lara Hajj",
+    "major": "Computer Science",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1025",
+    "name": "Majd Karam",
+    "major": "Computer Engineering",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1026",
+    "name": "Sara Issa",
+    "major": "Mathematics",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1027",
+    "name": "Fouad Harb",
+    "major": "Computer Science",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1028",
+    "name": "Tala Sfeir",
+    "major": "Computer Science",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1029",
+    "name": "Wael Najjar",
+    "major": "Computer Engineering",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S1030",
+    "name": "Reem Atallah",
+    "major": "Computer Science",
+    "year": 4,
+    "groupMember": false
+  },
+  {
+    "id": "S2001",
+    "name": "Malek Nasser",
+    "major": "Computer Engineering",
+    "year": 4,
+    "groupMember": true
+  },
+  {
+    "id": "S2002",
+    "name": "Hussein Ayash",
+    "major": "Computer Engineering",
+    "year": 4,
+    "groupMember": true
+  },
+  {
+    "id": "S2003",
+    "name": "Karl Saab",
+    "major": "Computer Engineering",
+    "year": 4,
+    "groupMember": true
+  }
+]

@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{B7D2E4A1-5C3F-4E8B-9A61-2F7C8D9E0A13}</ProjectGuid>
+    <RootNamespace>SmartUniversityGUI</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <!-- Uses whichever toolset your Visual Studio has (v141/v142/v143/v145): no retarget prompt -->
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <!-- Uses whichever toolset your Visual Studio has (v141/v142/v143/v145): no retarget prompt -->
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <!-- Uses whichever toolset your Visual Studio has (v141/v142/v143/v145): no retarget prompt -->
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <!-- Uses whichever toolset your Visual Studio has (v141/v142/v143/v145): no retarget prompt -->
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <!-- F5 runs from the project folder, so the GUI finds ..\SmartUniversity\data (the SAME data as the console program) -->
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <!-- F5 runs from the project folder, so the GUI finds ..\SmartUniversity\data (the SAME data as the console program) -->
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <!-- F5 runs from the project folder, so the GUI finds ..\SmartUniversity\data (the SAME data as the console program) -->
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <!-- F5 runs from the project folder, so the GUI finds ..\SmartUniversity\data (the SAME data as the console program) -->
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <!-- src = GUI code, ..\SmartUniversity = the shared model classes, third_party\imgui = Dear ImGui -->
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)..\SmartUniversity;$(ProjectDir)third_party\imgui;$(ProjectDir)third_party\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <!-- Windows subsystem: a normal window, no console behind it -->
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwmapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <!-- src = GUI code, ..\SmartUniversity = the shared model classes, third_party\imgui = Dear ImGui -->
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)..\SmartUniversity;$(ProjectDir)third_party\imgui;$(ProjectDir)third_party\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <!-- Windows subsystem: a normal window, no console behind it -->
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwmapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <!-- src = GUI code, ..\SmartUniversity = the shared model classes, third_party\imgui = Dear ImGui -->
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)..\SmartUniversity;$(ProjectDir)third_party\imgui;$(ProjectDir)third_party\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <!-- Windows subsystem: a normal window, no console behind it -->
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwmapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <!-- src = GUI code, ..\SmartUniversity = the shared model classes, third_party\imgui = Dear ImGui -->
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)..\SmartUniversity;$(ProjectDir)third_party\imgui;$(ProjectDir)third_party\imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <!-- Windows subsystem: a normal window, no console behind it -->
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwmapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\App.cpp" />
+    <ClCompile Include="src\EmbeddedFonts.cpp" />
+    <ClCompile Include="src\GraphView.cpp" />
+    <ClCompile Include="src\GuiMain_Win32.cpp" />
+    <ClCompile Include="src\PageColoringLab.cpp" />
+    <ClCompile Include="src\PageCommon.cpp" />
+    <ClCompile Include="src\PageConflicts.cpp" />
+    <ClCompile Include="src\PageCourses.cpp" />
+    <ClCompile Include="src\PageDashboard.cpp" />
+    <ClCompile Include="src\PageDataFiles.cpp" />
+    <ClCompile Include="src\PageExams.cpp" />
+    <ClCompile Include="src\PageGroup.cpp" />
+    <ClCompile Include="src\PageRegistrations.cpp" />
+    <ClCompile Include="src\PageStudents.cpp" />
+    <ClCompile Include="src\PageTimetable.cpp" />
+    <ClCompile Include="src\Theme.cpp" />
+    <ClCompile Include="src\Widgets.cpp" />
+    <ClCompile Include="..\SmartUniversity\ColoringStrategies.cpp" />
+    <ClCompile Include="..\SmartUniversity\ConflictGraph.cpp" />
+    <ClCompile Include="..\SmartUniversity\Course.cpp" />
+    <ClCompile Include="..\SmartUniversity\DataStore.cpp" />
+    <ClCompile Include="..\SmartUniversity\DateTime.cpp" />
+    <ClCompile Include="..\SmartUniversity\Entity.cpp" />
+    <ClCompile Include="..\SmartUniversity\Exam.cpp" />
+    <ClCompile Include="..\SmartUniversity\GraphPicture.cpp" />
+    <ClCompile Include="..\SmartUniversity\GroupPlanner.cpp" />
+    <ClCompile Include="..\SmartUniversity\Json.cpp" />
+    <ClCompile Include="..\SmartUniversity\Registration.cpp" />
+    <ClCompile Include="..\SmartUniversity\ReportBuilder.cpp" />
+    <ClCompile Include="..\SmartUniversity\Scheduler.cpp" />
+    <ClCompile Include="..\SmartUniversity\SeedData.cpp" />
+    <ClCompile Include="..\SmartUniversity\Student.cpp" />
+    <ClCompile Include="..\SmartUniversity\TablePrinter.cpp" />
+    <ClCompile Include="..\SmartUniversity\TextUtils.cpp" />
+    <ClCompile Include="..\SmartUniversity\Timetable.cpp" />
+    <ClCompile Include="..\SmartUniversity\University.cpp" />
+    <ClCompile Include="third_party\imgui\imgui.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_draw.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_tables.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_widgets.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\backends\imgui_impl_win32.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\backends\imgui_impl_dx11.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\misc\cpp\imgui_stdlib.cpp">
+      <!-- third-party code: compiled as is, without our warning level -->
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\App.h" />
+    <ClInclude Include="src\EmbeddedFonts.h" />
+    <ClInclude Include="src\GraphView.h" />
+    <ClInclude Include="src\Icons.h" />
+    <ClInclude Include="src\Pages.h" />
+    <ClInclude Include="src\Theme.h" />
+    <ClInclude Include="src\Widgets.h" />
+    <ClInclude Include="src\resource.h" />
+    <ClInclude Include="..\SmartUniversity\ColoringStrategies.h" />
+    <ClInclude Include="..\SmartUniversity\ConflictGraph.h" />
+    <ClInclude Include="..\SmartUniversity\Course.h" />
+    <ClInclude Include="..\SmartUniversity\DataStore.h" />
+    <ClInclude Include="..\SmartUniversity\DateTime.h" />
+    <ClInclude Include="..\SmartUniversity\Entity.h" />
+    <ClInclude Include="..\SmartUniversity\Exam.h" />
+    <ClInclude Include="..\SmartUniversity\GraphPicture.h" />
+    <ClInclude Include="..\SmartUniversity\GroupPlanner.h" />
+    <ClInclude Include="..\SmartUniversity\Json.h" />
+    <ClInclude Include="..\SmartUniversity\Registration.h" />
+    <ClInclude Include="..\SmartUniversity\ReportBuilder.h" />
+    <ClInclude Include="..\SmartUniversity\Scheduler.h" />
+    <ClInclude Include="..\SmartUniversity\SeedData.h" />
+    <ClInclude Include="..\SmartUniversity\Student.h" />
+    <ClInclude Include="..\SmartUniversity\TablePrinter.h" />
+    <ClInclude Include="..\SmartUniversity\TextUtils.h" />
+    <ClInclude Include="..\SmartUniversity\Timetable.h" />
+    <ClInclude Include="..\SmartUniversity\University.h" />
+    <ClInclude Include="..\SmartUniversity\Repository.h" />
+    <ClInclude Include="third_party\imgui\imgui.h" />
+    <ClInclude Include="third_party\imgui\imgui_internal.h" />
+    <ClInclude Include="third_party\imgui\imconfig.h" />
+    <ClInclude Include="third_party\imgui\imstb_rectpack.h" />
+    <ClInclude Include="third_party\imgui\imstb_textedit.h" />
+    <ClInclude Include="third_party\imgui\imstb_truetype.h" />
+    <ClInclude Include="third_party\imgui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="third_party\imgui\backends\imgui_impl_dx11.h" />
+    <ClInclude Include="third_party\imgui\misc\cpp\imgui_stdlib.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="SmartUniversityGUI.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\app.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="third_party\THIRD_PARTY_LICENSES.txt" />
+    <Text Include="third_party\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

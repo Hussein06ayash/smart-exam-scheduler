@@ -1,0 +1,187 @@
+{
+  "title": "University exam timetable",
+  "generatedAt": "2026-12-03T20:02:28Z",
+  "strategy": "DSatur (saturation degree)",
+  "totalSlots": 7,
+  "examDays": 3,
+  "config": {
+    "startDate": "2026-12-09",
+    "periods": [
+      {"start": "12:30", "end": "14:30"},
+      {"start": "14:45", "end": "16:45"},
+      {"start": "17:00", "end": "19:00"}
+    ],
+    "excludedWeekdays": ["Sat", "Sun"],
+    "maxExamsPerSlot": 0
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "12:30",
+      "end": "14:30",
+      "exams": [
+        {
+          "examId": "EX-COE418",
+          "course": "COE418 Database Systems",
+          "students": 3
+        },
+        {
+          "examId": "EX-CS101",
+          "course": "CS101 Introduction to Programming",
+          "students": 6
+        },
+        {
+          "examId": "EX-CS350",
+          "course": "CS350 Software Engineering",
+          "students": 4
+        },
+        {
+          "examId": "EX-STAT230",
+          "course": "STAT230 Probability and Statistics",
+          "students": 13
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "14:45",
+      "end": "16:45",
+      "exams": [
+        {
+          "examId": "EX-COE423",
+          "course": "COE423 Computer Architecture",
+          "students": 3
+        },
+        {
+          "examId": "EX-CS210",
+          "course": "CS210 Object-Oriented Programming",
+          "students": 13
+        },
+        {
+          "examId": "EX-CS330",
+          "course": "CS330 Operating Systems",
+          "students": 9
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "17:00",
+      "end": "19:00",
+      "exams": [
+        {
+          "examId": "EX-ELE537",
+          "course": "ELE537 Communication Systems",
+          "students": 3
+        },
+        {
+          "examId": "EX-ENGL201",
+          "course": "ENGL201 Technical Writing",
+          "students": 7
+        },
+        {
+          "examId": "EX-MATH201",
+          "course": "MATH201 Linear Algebra",
+          "students": 12
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "date": "2026-12-10",
+      "day": "Thu",
+      "start": "12:30",
+      "end": "14:30",
+      "exams": [
+        {
+          "examId": "EX-COE414",
+          "course": "COE414 Operating Systems",
+          "students": 2
+        },
+        {
+          "examId": "EX-COE546",
+          "course": "COE546 Machine Learning",
+          "students": 1
+        },
+        {
+          "examId": "EX-CS201",
+          "course": "CS201 Data Structures",
+          "students": 9
+        },
+        {
+          "examId": "EX-CS360",
+          "course": "CS360 Artificial Intelligence",
+          "students": 9
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "date": "2026-12-10",
+      "day": "Thu",
+      "start": "14:45",
+      "end": "16:45",
+      "exams": [
+        {
+          "examId": "EX-CS220",
+          "course": "CS220 Computer Organization",
+          "students": 9
+        },
+        {
+          "examId": "EX-CS340",
+          "course": "CS340 Computer Networks",
+          "students": 5
+        },
+        {
+          "examId": "EX-PHYS101",
+          "course": "PHYS101 General Physics I",
+          "students": 7
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "date": "2026-12-10",
+      "day": "Thu",
+      "start": "17:00",
+      "end": "19:00",
+      "exams": [
+        {
+          "examId": "EX-CS310",
+          "course": "CS310 Algorithms",
+          "students": 8
+        },
+        {
+          "examId": "EX-MATH101",
+          "course": "MATH101 Calculus I",
+          "students": 9
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "date": "2026-12-11",
+      "day": "Fri",
+      "start": "12:30",
+      "end": "14:30",
+      "exams": [
+        {
+          "examId": "EX-CS320",
+          "course": "CS320 Database Systems",
+          "students": 10
+        },
+        {
+          "examId": "EX-MATH210",
+          "course": "MATH210 Discrete Mathematics",
+          "students": 10
+        }
+      ]
+    }
+  ]
+}

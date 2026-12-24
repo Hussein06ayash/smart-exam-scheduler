@@ -1,0 +1,128 @@
+[
+  {
+    "code": "COE414",
+    "title": "Operating Systems",
+    "credits": 3,
+    "department": "Computer Engineering"
+  },
+  {
+    "code": "COE418",
+    "title": "Database Systems",
+    "credits": 3,
+    "department": "Computer Engineering"
+  },
+  {
+    "code": "COE423",
+    "title": "Computer Architecture",
+    "credits": 3,
+    "department": "Computer Engineering"
+  },
+  {
+    "code": "COE546",
+    "title": "Machine Learning",
+    "credits": 3,
+    "department": "Computer Engineering"
+  },
+  {
+    "code": "CS101",
+    "title": "Introduction to Programming",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS201",
+    "title": "Data Structures",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS210",
+    "title": "Object-Oriented Programming",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS220",
+    "title": "Computer Organization",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS310",
+    "title": "Algorithms",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS320",
+    "title": "Database Systems",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS330",
+    "title": "Operating Systems",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS340",
+    "title": "Computer Networks",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS350",
+    "title": "Software Engineering",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "CS360",
+    "title": "Artificial Intelligence",
+    "credits": 3,
+    "department": "Computer Science"
+  },
+  {
+    "code": "ELE537",
+    "title": "Communication Systems",
+    "credits": 3,
+    "department": "Electrical Engineering"
+  },
+  {
+    "code": "ENGL201",
+    "title": "Technical Writing",
+    "credits": 2,
+    "department": "Humanities"
+  },
+  {
+    "code": "MATH101",
+    "title": "Calculus I",
+    "credits": 4,
+    "department": "Mathematics"
+  },
+  {
+    "code": "MATH201",
+    "title": "Linear Algebra",
+    "credits": 3,
+    "department": "Mathematics"
+  },
+  {
+    "code": "MATH210",
+    "title": "Discrete Mathematics",
+    "credits": 3,
+    "department": "Mathematics"
+  },
+  {
+    "code": "PHYS101",
+    "title": "General Physics I",
+    "credits": 4,
+    "department": "Physics"
+  },
+  {
+    "code": "STAT230",
+    "title": "Probability and Statistics",
+    "credits": 3,
+    "department": "Mathematics"
+  }
+]

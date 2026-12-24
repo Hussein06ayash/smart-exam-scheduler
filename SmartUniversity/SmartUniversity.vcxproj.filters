@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Models">
+      <UniqueIdentifier>{920684A5-C8FC-50AF-99E8-122B0FF44A08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graph Coloring">
+      <UniqueIdentifier>{81CA13A6-8568-5580-BC04-68069D49D0D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{4DE9FD67-33BD-5057-A370-4BC490E36391}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Storage (JSON)">
+      <UniqueIdentifier>{660EEF60-5C2A-575A-ACAB-ED7915706AE0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Console UI">
+      <UniqueIdentifier>{DCCB95D6-2500-5831-9843-B27C21FEA930}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utilities">
+      <UniqueIdentifier>{5B67757C-5671-5F2A-9767-22B4C2531DD0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data (JSON files)">
+      <UniqueIdentifier>{8F2CD913-D05F-5EF0-AC89-8D7009AE6C87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7EE143F2-3600-5717-87A6-2C9EA999CC90}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Entity.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Student.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Course.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Exam.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Registration.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Timetable.cpp">
+      <Filter>Models</Filter>
+    </ClCompile>
+    <ClCompile Include="ConflictGraph.cpp">
+      <Filter>Graph Coloring</Filter>
+    </ClCompile>
+    <ClCompile Include="ColoringStrategies.cpp">
+      <Filter>Graph Coloring</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphPicture.cpp">
+      <Filter>Graph Coloring</Filter>
+    </ClCompile>
+    <ClCompile Include="Scheduler.cpp">
+      <Filter>Graph Coloring</Filter>
+    </ClCompile>
+    <ClCompile Include="University.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="GroupPlanner.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="Json.cpp">
+      <Filter>Storage (JSON)</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStore.cpp">
+      <Filter>Storage (JSON)</Filter>
+    </ClCompile>
+    <ClCompile Include="SeedData.cpp">
+      <Filter>Storage (JSON)</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleApp.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleInput.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TablePrinter.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="ReportBuilder.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="ManagementMenus.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SchedulingMenus.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="GroupMenu.cpp">
+      <Filter>Console UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TextUtils.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="DateTime.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Entity.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Course.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Exam.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Registration.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Repository.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Timetable.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="ConflictGraph.h">
+      <Filter>Graph Coloring</Filter>
+    </ClInclude>
+    <ClInclude Include="ColoringStrategies.h">
+      <Filter>Graph Coloring</Filter>
+    </ClInclude>
+    <ClInclude Include="GraphPicture.h">
+      <Filter>Graph Coloring</Filter>
+    </ClInclude>
+    <ClInclude Include="Scheduler.h">
+      <Filter>Graph Coloring</Filter>
+    </ClInclude>
+    <ClInclude Include="University.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="GroupPlanner.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="Json.h">
+      <Filter>Storage (JSON)</Filter>
+    </ClInclude>
+    <ClInclude Include="DataStore.h">
+      <Filter>Storage (JSON)</Filter>
+    </ClInclude>
+    <ClInclude Include="SeedData.h">
+      <Filter>Storage (JSON)</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleApp.h">
+      <Filter>Console UI</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleInput.h">
+      <Filter>Console UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TablePrinter.h">
+      <Filter>Console UI</Filter>
+    </ClInclude>
+    <ClInclude Include="ReportBuilder.h">
+      <Filter>Console UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TextUtils.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="DateTime.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="data\students.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+    <None Include="data\courses.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+    <None Include="data\registrations.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+    <None Include="data\exams.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+    <None Include="data\timetable.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+    <None Include="data\group_timetable.json">
+      <Filter>Data (JSON files)</Filter>
+    </None>
+  </ItemGroup>
+</Project>

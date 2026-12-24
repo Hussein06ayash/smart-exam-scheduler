@@ -1,0 +1,80 @@
+{
+  "title": "Personal timetable for our group",
+  "generatedAt": "2026-12-03T20:02:28Z",
+  "strategy": "DSatur (saturation degree)",
+  "totalSlots": 4,
+  "examDays": 2,
+  "config": {
+    "startDate": "2026-12-09",
+    "periods": [
+      {"start": "12:30", "end": "14:30"},
+      {"start": "14:45", "end": "16:45"},
+      {"start": "17:00", "end": "19:00"}
+    ],
+    "excludedWeekdays": ["Sat", "Sun"],
+    "maxExamsPerSlot": 0
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "12:30",
+      "end": "14:30",
+      "exams": [
+        {
+          "examId": "EX-COE418",
+          "course": "COE418 Database Systems",
+          "members": ["Malek Nasser", "Hussein Ayash", "Karl Saab"]
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "14:45",
+      "end": "16:45",
+      "exams": [
+        {
+          "examId": "EX-COE423",
+          "course": "COE423 Computer Architecture",
+          "members": ["Malek Nasser", "Hussein Ayash", "Karl Saab"]
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "date": "2026-12-09",
+      "day": "Wed",
+      "start": "17:00",
+      "end": "19:00",
+      "exams": [
+        {
+          "examId": "EX-ELE537",
+          "course": "ELE537 Communication Systems",
+          "members": ["Malek Nasser", "Hussein Ayash", "Karl Saab"]
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "date": "2026-12-10",
+      "day": "Thu",
+      "start": "12:30",
+      "end": "14:30",
+      "exams": [
+        {
+          "examId": "EX-COE414",
+          "course": "COE414 Operating Systems",
+          "members": ["Hussein Ayash", "Karl Saab"]
+        },
+        {
+          "examId": "EX-COE546",
+          "course": "COE546 Machine Learning",
+          "members": ["Malek Nasser"]
+        }
+      ]
+    }
+  ]
+}

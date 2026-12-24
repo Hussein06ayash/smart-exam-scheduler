@@ -1,0 +1,149 @@
+[
+  {
+    "id": "EX-COE414",
+    "courseCode": "COE414",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": {"date": "2026-12-11", "start": "14:45", "end": "16:45"}
+  },
+  {
+    "id": "EX-COE418",
+    "courseCode": "COE418",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": {"date": "2026-12-15", "start": "17:00", "end": "19:00"}
+  },
+  {
+    "id": "EX-COE423",
+    "courseCode": "COE423",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": {"date": "2026-12-17", "start": "12:30", "end": "14:30"}
+  },
+  {
+    "id": "EX-COE546",
+    "courseCode": "COE546",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": {"date": "2026-12-09", "start": "17:00", "end": "19:00"}
+  },
+  {
+    "id": "EX-CS101",
+    "courseCode": "CS101",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS201",
+    "courseCode": "CS201",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS210",
+    "courseCode": "CS210",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS220",
+    "courseCode": "CS220",
+    "type": "Final",
+    "durationMinutes": 90,
+    "official": null
+  },
+  {
+    "id": "EX-CS310",
+    "courseCode": "CS310",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS320",
+    "courseCode": "CS320",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS330",
+    "courseCode": "CS330",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-CS340",
+    "courseCode": "CS340",
+    "type": "Final",
+    "durationMinutes": 90,
+    "official": null
+  },
+  {
+    "id": "EX-CS350",
+    "courseCode": "CS350",
+    "type": "Final",
+    "durationMinutes": 90,
+    "official": null
+  },
+  {
+    "id": "EX-CS360",
+    "courseCode": "CS360",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-ELE537",
+    "courseCode": "ELE537",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": {"date": "2026-12-17", "start": "14:45", "end": "16:45"}
+  },
+  {
+    "id": "EX-ENGL201",
+    "courseCode": "ENGL201",
+    "type": "Final",
+    "durationMinutes": 90,
+    "official": null
+  },
+  {
+    "id": "EX-MATH101",
+    "courseCode": "MATH101",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-MATH201",
+    "courseCode": "MATH201",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-MATH210",
+    "courseCode": "MATH210",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-PHYS101",
+    "courseCode": "PHYS101",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  },
+  {
+    "id": "EX-STAT230",
+    "courseCode": "STAT230",
+    "type": "Final",
+    "durationMinutes": 120,
+    "official": null
+  }
+]

@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Application">
+      <UniqueIdentifier>{0BA83400-9D1F-5667-8DF8-09F74CC5D97C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pages">
+      <UniqueIdentifier>{EF723450-7767-54B6-AC8C-4EDB98106481}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Look and Feel">
+      <UniqueIdentifier>{44FFDCD3-E599-57D7-8E02-87260C0D2227}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shared Model (console project)">
+      <UniqueIdentifier>{59EA013B-F6E6-5025-9293-414B35E12DF8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party">
+      <UniqueIdentifier>{5CAC2604-1B53-56F1-A723-2FDC923E3FFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party\Dear ImGui">
+      <UniqueIdentifier>{A793584A-BC77-5ED1-B34C-DAFA7D1DECFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{473035D1-8C56-5511-AB36-95FE85B460CC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\App.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\EmbeddedFonts.cpp">
+      <Filter>Look and Feel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GraphView.cpp">
+      <Filter>Look and Feel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GuiMain_Win32.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageColoringLab.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageCommon.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageConflicts.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageCourses.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageDashboard.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageDataFiles.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageExams.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageGroup.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageRegistrations.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageStudents.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PageTimetable.cpp">
+      <Filter>Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Theme.cpp">
+      <Filter>Look and Feel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Widgets.cpp">
+      <Filter>Look and Feel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\ColoringStrategies.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\ConflictGraph.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Course.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\DataStore.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\DateTime.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Entity.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Exam.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\GraphPicture.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\GroupPlanner.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Json.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Registration.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\ReportBuilder.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Scheduler.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\SeedData.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Student.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\TablePrinter.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\TextUtils.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\Timetable.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SmartUniversity\University.cpp">
+      <Filter>Shared Model (console project)</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_draw.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_tables.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_widgets.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\imgui\misc\cpp\imgui_stdlib.cpp">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\App.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\EmbeddedFonts.h">
+      <Filter>Look and Feel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GraphView.h">
+      <Filter>Look and Feel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Icons.h">
+      <Filter>Look and Feel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Pages.h">
+      <Filter>Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Theme.h">
+      <Filter>Look and Feel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Widgets.h">
+      <Filter>Look and Feel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource.h">
+      <Filter>Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\ColoringStrategies.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\ConflictGraph.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Course.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\DataStore.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\DateTime.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Entity.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Exam.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\GraphPicture.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\GroupPlanner.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Json.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Registration.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\ReportBuilder.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Scheduler.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\SeedData.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Student.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\TablePrinter.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\TextUtils.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Timetable.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\University.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SmartUniversity\Repository.h">
+      <Filter>Shared Model (console project)</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imgui.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imgui_internal.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imconfig.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imstb_rectpack.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imstb_textedit.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\imstb_truetype.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\backends\imgui_impl_win32.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\backends\imgui_impl_dx11.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\imgui\misc\cpp\imgui_stdlib.h">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="SmartUniversityGUI.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\app.ico">
+      <Filter>Resources</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="third_party\THIRD_PARTY_LICENSES.txt">
+      <Filter>Third Party</Filter>
+    </Text>
+    <Text Include="third_party\imgui\LICENSE.txt">
+      <Filter>Third Party\Dear ImGui</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
